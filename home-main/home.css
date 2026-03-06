@@ -1,0 +1,433 @@
+*{
+    font-family: sans-serif;
+}
+
+.headern1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+.header2{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 500px 0 500px;
+}
+
+.hog{
+    padding-left: 600px;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+.home{
+    color: gray;
+}
+.logog{
+    color: gray;
+}
+.bodyy{
+    left: 200px;
+    width: 320px;
+}
+.wellcome{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;  
+    font-weight: 100; 
+}
+.text1{
+    display: flex;
+    font-size: 45px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+span{
+    font-weight: 900;
+}
+.mini{
+    padding-top: 14px;
+    padding-right: 5px;
+    width: 20px;
+    height: 20px;
+}
+.mini1{
+    display: flex;
+    flex-direction: row;    
+}
+.mini2{
+    display: flex;
+    flex-direction: row;    
+}
+.mini3{
+    display: flex;
+    flex-direction: row;    
+}
+.mini4{
+    display: flex;
+    flex-direction: row;    
+}
+.BookOnline{
+    display: flex;
+    background-color: transparent;
+    outline: none;
+    border-radius: 10px;
+    border: 1px solid black;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.photo1{
+    background-image: url("./asset/barber.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 500px;
+    height: 650px;
+    border-radius: 30px;
+}
+
+.hero{
+    padding-top: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.pngs{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    
+}
+.logo1{
+    display: flex;
+    flex-direction: column;
+    font-weight: 400;
+    font-size: 20px;
+}
+.logo2{
+    display: flex;
+    flex-direction: column;
+    font-weight: 400;
+    font-size: 20px;
+}
+.logo3{
+    display: flex;
+    flex-direction: column;
+    font-weight: 400;
+    font-size: 20px;
+}
+.logo4{
+    display: flex;
+    flex-direction: column;
+    font-weight: 400;
+    font-size: 20px;
+}
+.more{
+    width: 130px;
+    height: 50px;
+    border-radius: 15px;
+    background-color: black;
+    color: white;
+    border: none;
+    font-size: 20px;
+    line-break: auto;
+}
+.scissor{
+    display: flex;
+    width: 80px;
+    height: 80px;
+}
+.mansFacial{
+    width: 80px;
+    height: 80px;
+}
+.HairClipper{
+    width: 80px;
+    height: 80px;
+
+}
+.women{
+    width: 80px;
+    height: 80px;
+    
+}
+.ert{
+    padding-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+.wcu{
+    font-size: 50px;
+}
+.aboutus{
+    display: flex;
+    width: 1100px;
+    height: 650px;  
+    background-image: url(./asset/Haircut.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.whyChooseUs{
+    padding-top: 130px;
+    padding-left: 100px ;
+    width: 370px;
+    font-size: 20px;
+    
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.topp{
+    color: white;
+}
+.bottomm{
+    color: rgb(145, 144, 144);
+    font-weight: 100;
+}
+.erti{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 190px;
+    padding-left: 100px;
+    height: 300px;
+    font-size: 20px;
+    gap: 0px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(0, 0, 0);
+}
+.workingHourse{
+    width: 400px;
+    height: 500px;
+    text-align: center;
+    background-color: white;
+    border-radius: 30px;
+}
+.BookOnline1{
+    border-radius: 20px;
+    background-color: white;
+    border: 1px solid black;
+    width: 170px;
+    height: 60px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.wh{
+    color: grey;
+}
+.our-pricing{
+    justify-content: center;
+    align-items: center;
+    
+    display: flex;
+    flex-direction: column;
+}
+.left-right{
+    justify-content: space-between;
+    width: 850px;
+    display: flex;
+    flex-direction: row;
+}
+.services{
+    margin-top: 100px;
+}
+.service{
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    flex-direction: row;
+}
+.price1{
+    color: grey;
+    padding-left: 153px;
+}
+.price2{
+    color: grey;
+    padding-left: 85px;
+}
+.price3{
+    color: grey;
+    padding-left: 105px;
+}
+.price4{
+    color: grey;
+    padding-left: 125px;
+}
+.price5{
+    color: grey;
+    padding-left: 220px;
+}
+.price6{
+    color: grey;
+    padding-left: 131px;
+}
+.price7{
+    color: grey;
+    padding-left: 200px;
+}
+.price8{
+    color: grey;
+    padding-left: 220px;
+}
+.line{
+    width: 400px;
+    background-color: black;
+    height: 1px; 
+}
+.Barber-studio{
+    display: flex;
+    width: 1100px;
+    background-image: url(asset/background.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;   
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: lighter    ;
+}
+.barber{
+    border-radius: 100;
+}
+.mother{
+    height: 850px;
+    padding-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mrgvali{
+    display: flex;
+    margin-top: 100px;
+    margin-left: 100px;
+    border-radius: 50%;
+    height: 500px;
+    width: 500px;
+}
+.WelcomeTo{
+    border-radius: 30px;
+    width: 500px;
+    height: 390px;
+    background-color: #D9D9D9;
+    margin-top: 230px;
+    padding: 20px;
+    margin-left: -130px;
+}
+.BookOnline2{
+    
+    border-radius: 40px;
+    color: white;
+    border-radius: 20px;
+    background-color: rgb(0, 0, 0);
+    border: 1px solid black;
+    width: 170px;
+    height: 60px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.p1{
+    font-size: 20px;
+    font-weight: lighter;
+}
+
+.h11{
+    font-weight: lighter;
+    font-size: 50px;
+}
+.c1{
+    margin: 0;
+    color: #9D9570;
+}
+.father{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    left: 200px;
+}
+.consultation{
+    z-index: 2;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    width: 700px;
+    height: 350px;
+    top: 290px;
+    left: 200px ;
+    background-color: white;
+    border-radius: 40px;
+}
+.text{
+    margin-top: 50px;
+    display: flex;
+    padding-left: 50px;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 20px;
+}
+.BookOnline4{
+    border-radius: 40px;
+    color: rgb(0, 0, 0);
+    border-radius: 20px;
+    background-color: white;
+    border: 1px solid black;
+    width: 170px;
+    height: 60px;
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: 90px;
+    margin-top: 45px;
+}
+.png3{
+    border-radius: 50%;
+    width: 500px;
+    height: 500px;
+}
+.barberservice{
+    display: flex;
+    width: 70%;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+}
+.ertad{
+    display: flex;
+    flex-direction: column;
+    display: flex;
+    color: white;
+    width: 1000px;
+    flex-direction: row;
+    justify-content: center;
+}
+.ur{
+    background-color: #292D33;
+    display: flex;
+    color: white;
+    width: 1000px;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 300px;
+    margin-left: 500px;
+}
+.im{
+    color: white;
+    width: 50%;
+    margin-top: 200px;
+    margin-left: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.png4{
+    border-radius: 40px;
+    width: 400px;
+    height: 400px;
+}
